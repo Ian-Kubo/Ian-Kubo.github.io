@@ -10,7 +10,7 @@ labels:
   - Essays
 ---
 
-<img width="400px" class="rounded float-start pe-4" src="../img/software.png">
+<img width="400px" class="rounded float-start pe-4" src="../img/Landingpage.png">
 
 ## Building Better Software, One Pattern at a Time
 
