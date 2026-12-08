@@ -80,4 +80,4 @@ Reflecting on the development of Rate My Accessibility has allowed me to recogni
 
 Moving forward, I believe that understanding design patterns will help me become a more effective software engineer. However, I also recognize that using a design pattern simply for the sake of using one can introduce unnecessary complexity. Much like constructing a building, the goal is not to incorporate as many architectural designs as possible, but to select the designs that best serve the people who will use and maintain it.
 
-ChatGPT was used to assist with drafting, organizing, and refining this essay, as well as identifying and explaining design patterns reflected in the Rate My Accessibility project.
+ChatGPT was used to assist with refining this essay, as well as identifying and explaining design patterns reflected in the Rate My Accessibility project.
