@@ -12,51 +12,34 @@ labels:
 
 <img width="400px" class="rounded float-start pe-4" src="../img/Landingpage.png">
 
-## Building Better Software, One Pattern at a Time
+<h1>Introduction</h1>
 
-  Imagine constructing a building without a blueprint. Although it might be possible to construct a building from scratch without following any established design, doing so would likely introduce unnecessary complications. Architects do not reinvent the design of every staircase, doorway, or wheelchair ramp whenever they construct a new building. Instead, they rely on established designs that have proven to be effective in previous projects. Software engineering follows a similar principle through the use of design patterns.
+## Artificial Intelligence: The Second Pair of Eyes For My Work
 
-  Design patterns are reusable solutions to commonly occurring problems in software development. Rather than providing developers with an exact piece of code to copy, design patterns provide a general structure that can be adapted to the needs of a particular application. Design patterns are traditionally divided into three categories: creational, structural, and behavioral patterns. Creational patterns focus on how objects are created, structural patterns focus on how different parts of a system are organized, and behavioral patterns focus on how different parts communicate and interact with one another. Throughout the development of my final project, Rate My Accessibility, I encountered several examples of these principles in practice.
+Artificial intelligence has become an increasingly important tool in education, especially in fields such as computer science and software engineering. As programming languages, frameworks, and development tools continue to evolve, AI provides students with an additional resource for understanding unfamiliar concepts and solving complex problems. However, while AI can make software development more efficient, it is important to understand the difference between using AI to learn and relying on AI to do the learning for you.
+
+Throughout the course, the primary AI tool I used was ChatGPT. I used it for a variety of purposes, including debugging code, understanding software engineering concepts, improving technical essays, generating coding examples, and drafting my final project. Before taking this course, I primarily viewed AI as a tool for answering questions. However, throughout the semester, I began to see its potential as a collaborative programming tool that could provide suggestions, identify mistakes, and introduce me to alternative approaches.
+
+<h1>Personal Experience with AI</h1>
+
+## Experience Quizzes
+
+For experience quizzes, I generally preferred to work through the course material independently before consulting AI. Since many of these exercises were designed to reinforce concepts through hands-on learning, I felt that immediately asking AI for an answer would defeat their purpose.
+
+The benefitof completing these exercises independently was that I became more comfortable reading documentation and identifying solutions on my own. Although using AI could have saved time, working through the problems myself helped me develop a better understanding of the material and be prepared for in-class quizzes. 
+
+## Practice Quizes
+
+Again, I generally approached practice quizzes as an opportunity to evaluate my understanding of the course material. Rather than immediately consulting ChatGPT, I preferred to attempt the questions independently.
+
+Practice quizzes are particularly valuable because they identify areas where I need additional studying. If AI were to provide the answers before I attempted the questions, it would become difficult to distinguish what I actually understood from what AI understood. However, I think AI can be particularly useful after completing a practice quiz by providing additional explanations or generating similar practice problems.
   
-## Putting the Pieces Together
-
-  Rate My Accessibility is a web application designed to help students locate and rate accessibility features across the University of Hawaiʻi campus. These features include elevators, wheelchair ramps, and accessible parking spaces. In developing the application, my team and I used React and Next.js to create a website consisting of several interconnected components.
-
-  One design approach that is particularly apparent in our project is the component composition pattern. Rather than creating an entire webpage within a single file, we divided the website into smaller components, such as the navigation bar, landing page sections, footers, and quick links. Each component serves a particular purpose and can be incorporated into a larger webpage.
-
-  This approach is similar to constructing a building using individual sections. If a doorway needs to be replaced, there should be no reason to reconstruct the entire building. Similarly, if I want to change the appearance of our navigation bar, I can modify its respective component without having to individually update every page that uses it. Component composition also makes collaborating with other developers easier because different members of a team can work on separate components without constantly modifying the same files.
+## Quizzes 
   
-## Responding to Change
-  
-  Another example of a design pattern within our project is the Observer pattern. The Observer pattern allows different parts of a system to respond to events or changes without requiring those parts to be tightly connected.
+For graded quizzes, I again preferred to rely on my own knowledge and the resources permitted by the course. Since there was alot more pressure to do well on the quizzes since they were graded as all or nothing, I did check my work with AI after I had attempted the quiz myself first. Quizzes provide an opportunity to demonstrate my understanding of software engineering concepts, and relying on AI too much would make it difficult to accurately assess my progress. Although AI could potentially answer many of the questions, I believe that the ability to independently recall and apply programming concepts is an important skill that should not be replaced by AI.
 
-  One feature I worked on was making our navigation bar transparent when the user was at the top of the webpage and changing its appearance as the user scrolled down. To accomplish this, I implemented an event listener that observes scrolling events and updates the state of the navigation bar accordingly.
 
-A portion of this implementation is shown below:
-```tsx
-const [scrolled, setScrolled] = useState(false);
-
-useEffect(() => {
-  const handleScroll = () => {
-    setScrolled(window.scrollY > 20);
-  };
-
-  handleScroll();
-
-  window.addEventListener('scroll', handleScroll, {
-    passive: true,
-  });
-
-  return () => {
-    window.removeEventListener('scroll', handleScroll);
-  };
-}, []);
-```
-  Whenever the user scrolls, the browser notifies the registered event listener, allowing the navigation bar to respond accordingly. This demonstrates the principles of the Observer pattern through JavaScript's event system.
-
-  I found this example particularly interesting because it demonstrated how a relatively simple visual feature could incorporate a much broader software engineering concept. Design patterns are not necessarily reserved for large or complicated systems. They can be found in many of the smaller features that collectively make an application more interactive.
-
-## Keeping Complexity Behind the Scenes
+## Essays
 
   A third design pattern reflected in our application is the Facade pattern. The purpose of this pattern is to provide a simpler interface for interacting with a more complicated system.
 
