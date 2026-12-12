@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Artificial Intelligence: The Second Pair of Eyes For My Work"
+title: "Beyond the Code: What It Means to Be a Software Engineer"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
 published: true
@@ -13,7 +13,7 @@ labels:
 <img width="400px" class="rounded float-start pe-4" align="center" src="../img/AI_PIC.jpg">
 
 
-## Beyond the Code: What It Means to Be a Software Engineer
+## Introduction
 
 Coming into ICS 314, I primarily viewed software engineering as the process of writing code to develop a functioning application. I assumed that becoming a better software engineer meant becoming more proficient in different programming languages and technologies. Although these skills are certainly important, ICS 314 has taught me that software engineering encompasses much more than just programming. Developing software requires organization, collaboration, adaptability, and an understanding of how individual decisions can affect the overall quality of a project. Throughout this course, three concepts that have particularly stood out to me are agile project management, configuration management, and coding standards. While I primarily gained experience with these concepts through web application development, their applications extend far beyond the scope of this class.
 
