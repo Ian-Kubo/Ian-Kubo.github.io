@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Beyond the Code: What It Means to Be a Software Engineer"
 # All dates must be YYYY-MM-DD format!
-date: 2026-12-03
+date: 2026-12-11
 published: true
 labels:
   - Computer Science
