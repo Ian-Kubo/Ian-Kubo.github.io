@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "The Use of AI"
+title: "Artificial Intelligence: The Second Pair of Eyes For My Work"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
 published: true
@@ -13,8 +13,6 @@ labels:
 <img width="400px" class="rounded float-start pe-4" align="center" src="../img/AI_PIC.jpg">
 
 <h1>Introduction</h1>
-
-## Artificial Intelligence: The Second Pair of Eyes For My Work
 
 Artificial intelligence has become an increasingly important tool in education, especially in fields such as computer science and software engineering. As programming languages, frameworks, and development tools continue to evolve, AI provides students with an additional resource for understanding unfamiliar concepts and solving complex problems. However, while AI can make software development more efficient, it is important to understand the difference between using AI to learn and relying on AI to do the learning for you.
 
