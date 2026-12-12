@@ -10,7 +10,7 @@ labels:
   - Essays
 ---
 
-<img width="400px" class="rounded float-start pe-4" align="center" src="../img/AI_PIC.jpg">
+<img width="400px" class="rounded float-start pe-4" align="center" src="../img/software.jpg">
 
 
 ## Introduction
