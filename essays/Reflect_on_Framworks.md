@@ -4,7 +4,7 @@ type: essay
 title: "The Beautiful World of UI"
 # All dates must be YYYY-MM-DD format!
 date: 2026-10-07
-published: True
+published: False
 labels:
   - Computer Science
   - Front-End
