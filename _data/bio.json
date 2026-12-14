@@ -6,7 +6,7 @@
     "email": "iank9@hawaii.edu",
     "phone": "808-445-7529",
     "website": "https://ian-kubo.github.io/",
-    "summary": "I am currently studying for a B.S. in Computer Science at the University of Hawaii at Manoa. My expected graduation date is Spring 2028.",
+    "summary": "I am currently studying for a B.S. in Computer Science on the premedical track at the University of Hawaii at Manoa. My expected graduation date is Spring 2028.",
     "location": { "address": "", "postalCode": "96815", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "ian-kubo", "url": "https://github.com/Ian-Kubo/" },
@@ -21,7 +21,7 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Python"]
+      "keywords": [ "C", "C++", "Java", "Javascript", "Python","R"]
     },
     {
       "name": "Toolsets/OS",
