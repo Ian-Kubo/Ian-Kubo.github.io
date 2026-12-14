@@ -4,7 +4,7 @@ type: project
 image: img/Plate.jpg
 title: "For the Love of Cooking"
 date: 2025
-published: True
+published: False
 labels:
   - GitHub
   - Food
