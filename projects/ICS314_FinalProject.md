@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/M3LandingPage.png
+image: img/ICS314_Final.png
 title: "Rate My Accessibility"
 date: 2026
 published: true
