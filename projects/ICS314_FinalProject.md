@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/ICS314_ProjectPic.png
+image: img/ICS314_FinalProject/ICS314_ProjectPic.png
 title: "Rate My Accessibility"
 date: 2026
 published: true
@@ -12,6 +12,9 @@ labels:
   - Playwright
 summary: "Our team created an accessibility feature rating application for the UH Manoa Community. "
 ---
+
+In all honesty, some of the elevators on the UH Manoa campus definitely need a facelift. Not only are they not a pretty sight, but they could potentially be safety hazards. Our web application, Rate My Accessibility, is dedicated to shedding light on accessibility features on campus that could use some improvement.  
+
 
 <div class="text-center p-4">
   <img width="200px" src="../img/scraping1.png" class="img-thumbnail" >
