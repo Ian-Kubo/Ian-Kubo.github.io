@@ -2,14 +2,15 @@
 layout: project
 type: project
 image: img/webscrape.png
-title: "Webscraper"
+title: "Rate My Accessibility"
 date: 2026
 published: true
 labels:
-  - AI
-  - Python
-  - Data Science
-summary: "I Developed a Small Scale Webscraper Using Scrapy and Spiders."
+  - Typescript
+  - Next.js
+  - PostgreSQL
+  - Playwright
+summary: "Our team created an accessibility feature rating application for the UH Manoa Community. "
 ---
 
 <div class="text-center p-4">
