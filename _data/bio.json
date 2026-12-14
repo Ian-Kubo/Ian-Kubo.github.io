@@ -14,8 +14,8 @@
     ]
   },
   "interests": [
-    { "name": "Network Science" },
     { "name": "Data Science" },
+    { "name": "Medicine" },
     { "name": "Healthcare" }
   ],
   "skills": [
