@@ -4,7 +4,7 @@ type: essay
 title: "Final Project Idea"
 # All dates must be YYYY-MM-DD format!
 date: 2026-011-05
-published: true
+published: False
 labels:
   - Software Engineering
 ---
