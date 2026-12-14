@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Ian Kubo",
-    "label": "Student",
+    "label": "Computer Science Student | Aspiring Physician",
     "picture": "https://avatars.githubusercontent.com/u/280248856?s=400&u=3475842d62732a26a9105ff1a00fcf89da472ee9&v=4",
     "email": "iank9@hawaii.edu",
     "phone": "808-445-7529",
     "website": "https://ian-kubo.github.io/",
-    "summary": "I am currently studying for a B.S. in Computer Science on the premedical track at the University of Hawaii at Manoa. My expected graduation date is Spring 2028.",
+    "summary": "I am currently pursuing a B.S. in Computer Science on the premedical track at the University of Hawaii at Manoa and expect to graduate in Spring 2028. My interests include medicine and the use of data science to solve health related problems. My experience working in healthcare has developed my skills of teamwork, communication, and problem solving. ",
     "location": { "address": "", "postalCode": "96815", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "ian-kubo", "url": "https://github.com/Ian-Kubo/" },
@@ -71,8 +71,8 @@
       "organization": "Queen's Medical Center",
       "website": "",
       "position": "Hospital Volunteer",
-      "startDate": "2024-12-01",
-      "endDate": "Present",
+      "startDate": "2024-6-01",
+      "endDate": "2024-12-01",
       "summary": "",
       "highlights": [
         "Assist nurses and staff with administrative work",
