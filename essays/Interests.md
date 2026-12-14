@@ -4,7 +4,7 @@ type: essay
 title: "The Software Engineer Journey"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-13
-published: true
+published: False
 labels:
   - Computer Science
 ---
