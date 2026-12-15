@@ -61,3 +61,5 @@ Additionally, I would use a timer to track both coding and non-coding activities
 Before this experience, I primarily viewed effort estimation as determining how long it would take to implement a particular feature. However, throughout the development of Rate My Accessibility, I learned that effective effort estimation requires considering the entire development process, including activities that do not directly involve writing code.
 
 Although my estimates were often inaccurate, tracking my actual effort provided valuable insight into my development habits and the limitations of my estimation process. Moving forward, I hope to use historical development data and more consistent tracking methods to make better-informed estimates. Ultimately, effort estimation is not about perfectly predicting the future, but about continually improving the way developers plan, organize, and manage their work.
+
+Use of AI: AI was used to help draft and revise this essay. However, all ideas and conclusions were my own.
