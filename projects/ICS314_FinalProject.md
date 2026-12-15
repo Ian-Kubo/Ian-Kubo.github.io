@@ -35,5 +35,7 @@ For our first milestone, I designed the general Landing Page for the application
 
 ## Refining Our Application 
 
-In the next milestone, I helped complete two important tasks: Create a feature filter
+In the next milestone, I helped complete two important tasks: Creating feature filters on the feature listing page and map page. I used coding patterns taught throughout the course, such as implementing the .filter() and .findMany() Typescript methods to browse through all the seeded data. Users are able to refine their search by building, location and specific accessibility feature. They are also allowed to clear all search filters. 
+
+On top of these tasks, I also continued to update the UI of all the pages. With the help of AI, the
   
