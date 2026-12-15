@@ -250,3 +250,5 @@ Although AI helped me become more productive, it also demonstrated the importanc
 Moving forward, I hope to continue using AI as a tool that complements my abilities rather than replaces them. I believe that software engineering education should embrace AI while maintaining an emphasis on independent problem-solving, technical understanding, and responsible development practices.
 
 Ultimately, the value of AI is not simply its ability to write code, but its ability to help developers become more knowledgeable, efficient, and adaptable problem solvers.
+
+Use of AI: AI was used to help draft and revise this essay. However, all ideas and conclusions were my own. 
