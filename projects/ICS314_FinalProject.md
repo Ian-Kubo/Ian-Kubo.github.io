@@ -35,7 +35,11 @@ For our first milestone, I designed the general Landing Page for the application
 
 ## Refining Our Application 
 
-In the next milestone, I helped complete two important tasks: Creating feature filters on the feature listing page and map page. I used coding patterns taught throughout the course, such as implementing the .filter() and .findMany() Typescript methods to browse through all the seeded data. Users are able to refine their search by building, location and specific accessibility feature. They are also allowed to clear all search filters. 
+In the next milestone, I helped complete two important tasks: Creating feature filters on the feature listing page and map page. I used coding patterns taught throughout the course, such as implementing the .filter() and .findMany() Typescript methods to browse through all the seeded data. Users are able to refine their search by building, location, and specific accessibility feature. They are also allowed to clear all search filters. 
 
-On top of these tasks, I also continued to update the UI of all the pages. With the help of AI, the
+On top of these tasks, I also continued to update the UI of all the pages. With AI assistance, one of the most striking improvements to our page was the inclusion of motion. Timed-scrolling carasouls, color transitions, and other visual enhancements were created. One of my proudest contributions to this project was the color transition and design for the navbar. Whenever a user scrolls below a page, the navbar remains within view allowing users to conveniently click on links when they are ready. 
+
+## Team Effort 
+
+<strong></strong>
   
