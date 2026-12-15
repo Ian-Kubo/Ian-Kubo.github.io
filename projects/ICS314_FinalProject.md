@@ -21,7 +21,7 @@ In all honesty, some of the elevators on the UH Manoa campus definitely need a f
   <img width="200px" src="../img/scraping2.png" class="img-thumbnail" >
 </div>
 
-  Webscraping is the automated method of extracting, cleaning, and structuring large amounts of data from websites. I created a simple webscraper using scrapy, an open-source python webcrawling and data-extraction framework. Webcrawling specifically was done by creating custom python classes, called spiders, to define how a website gets crawled and what information is collected. This project started by just watching tutorials on scrapy and reading needed documentation to understand how the framework worked. I then used what I learned to create a scraper that could navigate a website, such as nbcnews.com, and collect information from its pages.  
+  
 
   My main role in this project was setting up and programming the web scraper in VScode. I was responsible for creating the spider, determining what information I wanted to extract, and figuring out how to organize the collected data. Since I was actively learning Scrapy along the way, I did run into some problems. One issue was creating code for processing data from a website since I wanted the spider to return both a headline and the link to a certain page. I was responsible for the majority of the project, including writing the Python code and troubleshooting problems that came up during development.
 
