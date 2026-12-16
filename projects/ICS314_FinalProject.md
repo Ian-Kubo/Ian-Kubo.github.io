@@ -12,7 +12,9 @@ labels:
   - Playwright
 summary: "Our team created an accessibility feature rating application for the UH Manoa Community. "
 ---
+<a href="https://rate-my-accessibility-application.vercel.app/" style="text-decoration: none;">Try Rate My Accessibility</a> | 
 
+<br>
 In all honesty, some of the elevators on the UH Manoa campus definitely need a facelift. Not only are they not a pretty sight, but they could potentially be safety hazards. Our web application, Rate My Accessibility, is dedicated to shedding light on accessibility features on campus that are not widely known, poorly maintained, or could use some improvement.  
 
 
