@@ -41,5 +41,17 @@ On top of these tasks, I also continued to update the UI of all the pages. With 
 
 ## Team Effort 
 
-<strong></strong>
+<strong>Documentation</strong>: Our entire team contributed to the documentation of our project progress using a dedicated github.io organization page. 
+
+<strong>Deployment</strong>: We deployed our application via a Vercel cloud-based server. Deployment on this site was probably our team's biggest challenge because we were all unfamiliar with the platform.
+
+<strong>Testing</strong>: Playwright testing was done by Nathan Leung. He made sure that our CI for our project was passing at all times. 
+
+## Reflection 
+
+Creating Rate My Accessibility gave me a lot of insight into the daily tasks of a software engineer. Getting involved with a team to put something together is both tedious and rewarding. I've realized that good communication is an integral part in getting something done. Throughout our project, there were a few times where we miscommunicated on the order of tasks needed to be done, which led to confusion. However, we resolved this by developing a more concrete and organized plan along with frequent check-ins on what our priorities were. 
+
+In terms of learning more about software engineering tools, I was exposed to Vercel deployment, Playwright testing, new react/next.js techniques, and more github shortcuts just to name a few. I also learned how to better use AI to my advantage. When drafting new ideas  learning about new design patterns, and fixing issues, AI was my go-to. 
+
+Ultimately, building this application gave me newfound understanding about the intricaces of software development and implementation. Taking an idea and turning it into a working model that the public can use is definitely a great feeling. I'd like to thank my teammates for the great work they have done. Check out Rate My Accessibility!
   
