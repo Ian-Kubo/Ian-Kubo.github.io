@@ -13,14 +13,15 @@ labels:
 summary: "Our team created an accessibility feature rating application for the UH Manoa Community. "
 ---
 [Try Rate My Accessibility](https://rate-my-accessibility-application.vercel.app/) <strong>·</strong> [Access the Source Code](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application) <strong>·</strong> [Read More About the Project](https://rate-my-accessibility.github.io/)
-In all honesty, some of the elevators on the UH Manoa campus definitely need a facelift. Not only are they not a pretty sight, but they could potentially be safety hazards. Our web application, Rate My Accessibility, is dedicated to shedding light on accessibility features on campus that are not widely known, poorly maintained, or could use some improvement.  
+
+In all honesty, some of the elevators on campus definitely need a facelift. Not only are they not a pretty sight, but they could potentially be safety hazards. Our web application, Rate My Accessibility, is dedicated to shedding light on accessibility features on campus that are not widely known, poorly maintained, or could use some improvement.  
 
 
 <div class="text-center p-4">
   <img width="500px" src="../img/ICS314_FinalProject/M3-1_LandingPage.png" >
 </div>
 
-Rate My Accessibility aims to address these issues by providing an interactive accessibility rating map that allows students and faculty to locate, review, and rate accessibility features throughout the UH Manoa campus. Having a common place to share their experiences, users can help others identify reliable accessibility options while also highlighting areas that need improvement. 
+Rate My Accessibility aims to address campus issues by providing an interactive accessibility rating map that allows students and faculty to locate, review, and rate accessibility features throughout the UH Manoa campus. Having a common place to share their experiences, users can help others identify reliable accessibility options while also highlighting areas that need improvement. 
 
 I built this app alongside Nathan Leung, Maximo Vicente, Mace Mori, and Donovan Tapper for Software Engineering I (ICS 314) at UH Manoa. 
 
