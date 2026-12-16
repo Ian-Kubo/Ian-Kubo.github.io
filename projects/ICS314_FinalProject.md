@@ -17,8 +17,7 @@ In all honesty, some of the elevators on the UH Manoa campus definitely need a f
 
 
 <div class="text-center p-4">
-  <img width="200px" src="../img/scraping1.png" class="img-thumbnail" >
-  <img width="200px" src="../img/scraping2.png" class="img-thumbnail" >
+  <img width="500px" src="../img/ICS314_FinalProject/M3-1_LandingPage.png" >
 </div>
 
 Rate My Accessibility aims to address these issues by providing an interactive accessibility rating map that allows students and faculty to locate, review, and rate accessibility features throughout the UH Manoa campus. Having a common place to share their experiences, users can help others identify reliable accessibility options while also highlighting areas that need improvement. 
@@ -38,7 +37,7 @@ For our first milestone, I designed the general Landing Page for the application
 In the next milestone, I helped complete two important tasks: Creating feature filters on the feature listing page and map page. I used coding patterns taught throughout the course, such as implementing the .filter() and .findMany() Typescript methods to browse through all the seeded data. Users are able to refine their search by building, location, and specific accessibility feature. They are also allowed to clear all search filters. 
 
 <div class="text-center p-4">
-  <img width="400px" src="../img/ICS314_FinalProject/M3FeaturesPage.png" >
+  <img width="500px" src="../img/ICS314_FinalProject/M3FeaturesPage.png" >
 </div>
 
 On top of these tasks, I also continued to update the UI of all the pages. With AI assistance, one of the most striking improvements to our page was the inclusion of motion. Timed-scrolling carasouls, color transitions, and other visual enhancements were created. One of my proudest contributions to this project was the color transition and design for the navbar. Whenever a user scrolls below a page, the navbar remains within view allowing users to conveniently click on links when they are ready. 
