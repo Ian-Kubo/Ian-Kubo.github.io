@@ -1,13 +1,14 @@
 ---
 layout: project
 type: project
-image: img/Fishing.png
+image: img/FishingProject/Fishing.png
 title: "Something Fishy"
 date: 2026
 published: true
 labels:
-  - Lisp
-  - GitHub
+  - Java
+  - JUnit
+  - OOP
 summary: "A Simple Fishing Game Developed for ICS 211."
 ---
 
@@ -20,7 +21,7 @@ summary: "A Simple Fishing Game Developed for ICS 211."
 
 Get your lines out and reel in some fresh catches!
 
-## Game Details 
+## Setting the Pond  
 This game is a competitive fishing tournament where players compete to catch the heaviest fish. At the start of each month, the fishpond is randomly populated with different in-game indigenous fish. Smaller fish appear closer to the shore, while larger fish are more available in deeper waters. Players can observe the pond with varying levels of detail depending on distance: nearby fish are clearly visible while fish appear as shadows in murky waters, and fish in the deepest waters provide no information at all. Each player gets five actions per month, alternating turns, and can either spend an action to view pond information or cast a fishing line.
   
 When casting, players choose both a location and whether to use a previously caught fish as bait. Bait affects gameplay because fish have a chance to notice it, with the Oama species being more attractive than standard bait. Once a fish is triggered, a random outcome determines what happens next, with possible results including a successful catch, the line snapping, or even hooking unwanted items like garbage. If a fish is caught, the player must decide whether to keep it. Legal fish can be stored in the player’s inventory, while illegal catches result in penalties, adding a risk-reward element to every decision.
@@ -35,7 +36,11 @@ Source code made available upon request since it is a private repository
   Since this project was accomplished by teams of three, we broke down the project into thirds. My two other teammates handled UI design and the "season" mechanics, ultimately adding up to one complete game. My primary role for this project was developing algorithms for the fishing mechanics. I used switch statements to create different fishing scenarios and a heap to act the player's inventory. 
   
   This project helped me better understand several CS related topics. First off, we collaborated using Github. This taught me how to clone repositories, use branching for work, and commit and push projects onto the repository. Using Github also helped me better develop my soft skills of communication and collaboration within a team. In terms of programming, the game was made to hone our knowledge on basic data structures and algorithms and object-oriented programming. Creating a fun but complex project helped me have a deeper understanding on topics such as abstract classes, interfaces, and heaps in Java. Overall, creating this game with my team was extremely beneficial in my journey as a software engineering. Our finale consisted of presenting this project to an undergraduate research fair: Check out the poster! 
-<img width="500px" class="img-fluid" src="../img/Poster.png">
+
+<div class="text-center p-4">
+ <img width="500px" class="img-fluid" src="../img/FishingProject/Poster.png">
+</div>
+
   
 
 
