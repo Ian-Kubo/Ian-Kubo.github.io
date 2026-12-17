@@ -7,6 +7,7 @@ date: 2026-09-13
 published: True
 labels:
   - Computer Science
+  - Essays
 ---
 
 <img width="400px" class="img-fluid" src="../img/Journey.png">
