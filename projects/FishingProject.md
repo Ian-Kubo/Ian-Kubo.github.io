@@ -11,7 +11,10 @@ labels:
 summary: "A Simple Fishing Game Developed for ICS 211."
 ---
 
-<img class="img-fluid" src="../img/FishBanner.jpg">
+
+<div class="text-center p-4">
+  <img class="img-fluid" src="img/FishingProject/FishBanner.jpg">
+</div>
 
   Something Fishy is a two-person, turn-based fishing game that will definitely have you hooked! The goal of this game is simple: to compete throughout the fishing season and catch the largest fish! The "pond" contains varying fish population densities, and it is your job at the end of the game that your basket contains the largest fish. At the end of the season, the three largest catches from each payer are weighed, and the person with the highest average weight wins. 
 
