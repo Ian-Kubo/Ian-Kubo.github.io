@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/webscrape.png
+image: img/webscraper/webscrape.png
 title: "Webscraper"
 date: 2026
 published: true
