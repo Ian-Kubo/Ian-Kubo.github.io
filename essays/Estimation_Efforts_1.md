@@ -10,7 +10,7 @@ labels:
   - Essays
 ---
 
-<img width="400px" src="../img/software.png">
+<img width="400px" src="../img/M3-1_LandingPageEstimation.png">
 
 ## Introduction
 
