@@ -29,4 +29,6 @@ In the future, I hope to apply these skills to projects that allow me to build p
 After finishing ICS 314, I can say that I have definitely learned a lot and honed my hard and soft skills. At the beginning of the course, I got exposed to the pace of deadlines for software engineering projects through the timed WODs. Learning about front end frameworks was a review for me, but the backend database skills was whole new territory. However, although I was intimidated and slightly confused about terms such as schemas and generating seeds, after a bit of practice and outside studying, I began to get better at working with database methods. For our final project, our team used the frontend and backend techniques learned throughout the course to create a useful web application for the UH Manoa community. Developing the project was slightly frustrating but extremely eye-opening. Working with a team, organizing the build process, and completing a big task gave me more confidence for the future. 
 
 -Ian Kubo
+
+Use of AI: AI was used to help draft and revise this essay. However, all ideas and conclusions were my own.
   
