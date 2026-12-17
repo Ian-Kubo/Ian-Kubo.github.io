@@ -10,7 +10,10 @@ labels:
   - Essays
 ---
 
-<img width="400px" class="img-fluid" src="../img/Journey.png">
+<div class="text-center p-4">
+  <img width="400px" src="../img/Journey.png">
+</div>
+
 
 ## Life is a Journey, Not a Destination
 
