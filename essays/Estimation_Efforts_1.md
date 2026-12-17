@@ -10,7 +10,7 @@ labels:
   - Essays
 ---
 
-<img width="400px" class="rounded float-start pe-4" src="../img/Landingpage.png">
+<img width="400px" class="rounded float-start pe-4" src="../img/M3-1_LandingPage.png">
 
 ## Introduction
 
